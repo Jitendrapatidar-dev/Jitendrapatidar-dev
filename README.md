@@ -29,7 +29,7 @@ I specialize in building **offline-first desktop billing and management software
 - 🏢 **Brand:** JP Software Solution (Mandsaur, MP, India)
 - 📧 **Email:** jitendrapatidar36920@gmail.com
 - mob-7247489015
--
+
 
 <!--
 **Jitendrapatidar-dev/Jitendrapatidar-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
